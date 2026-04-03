@@ -1,9 +1,15 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    icalendar (2.5.3)
+    base64 (0.3.0)
+    icalendar (2.12.2)
+      base64
       ice_cube (~> 0.16)
-    ice_cube (0.16.3)
+      logger
+      ostruct
+    ice_cube (0.17.0)
+    logger (1.7.0)
+    ostruct (0.6.3)
 
 PLATFORMS
   ruby
